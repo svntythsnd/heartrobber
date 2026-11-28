@@ -22,7 +22,7 @@
                     "count": {
                       "type": "minecraft:uniform",
                       "max": 45,
-                      "min": 12
+                      "min": 5
                     }
                   },
                   "condition": {

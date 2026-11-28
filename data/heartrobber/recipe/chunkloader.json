@@ -1,6 +1,6 @@
 {
   "type": "minecraft:crafting_shaped",
-  "category": "misc",
+  "category": "redstone",
   "key": {
     "#": "minecraft:test_instance_block",
     "@": "minecraft:chiseled_stone_bricks",
