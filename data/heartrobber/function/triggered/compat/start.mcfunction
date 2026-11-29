@@ -7,6 +7,9 @@ data modify storage heartrobber:temp compat_queue append from entity @s Inventor
 function heartrobber:triggered/compat/fix_byte/iteration
 data modify storage heartrobber:temp compat_queue append from entity @s Inventory[{components:{"minecraft:custom_data":{"heartrobber:type":6b}}}]
 function heartrobber:triggered/compat/card_update/iteration
+data modify storage heartrobber:temp compat_queue append from entity @s Inventory[{components:{"minecraft:custom_data":{"heartrobber:type":39b}}}]
+data modify storage heartrobber:temp compat_queue append from entity @s Inventory[{components:{"minecraft:item_model":"heartrobber:signed_tag_and_inscriber","minecraft:custom_data":{"heartrobber:type":4b}}}]
+function heartrobber:triggered/compat/signature_update/iteration
 data modify storage heartrobber:temp compat_queue append from entity @s Inventory[{id:"minecraft:decorated_pot"}]
 function heartrobber:triggered/compat/pot_fix/iteration
 data modify storage heartrobber:temp compat_queue append from entity @s Inventory[{id:"minecraft:brewing_stand"}]

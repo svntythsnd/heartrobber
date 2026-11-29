@@ -1,0 +1,22 @@
+{
+  "parent": "heartrobber:metallurgy/inscribe",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.heartrobber.metallurgy.sign_inscriber.description"
+    },
+    "icon": {
+      "id": "minecraft:clock",
+      "components": {
+        "item_model": "heartrobber:inscribed_token"
+      }
+    },
+    "title": {
+      "translate": "advancements.heartrobber.metallurgy.sign_inscriber.title"
+    }
+  }
+}

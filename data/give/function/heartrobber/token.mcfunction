@@ -1,0 +1,1 @@
+give @s clock[item_model="heartrobber:token",item_name={"translate":"item.heartrobber.token","fallback":"item.heartrobber.token"},custom_data={"heartrobber:type":38b},max_stack_size=16]

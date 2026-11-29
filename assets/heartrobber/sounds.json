@@ -303,6 +303,26 @@
       }
     ]
   },
+  "item.inscribed_token.sign": {
+    "subtitle": "subtitles.heartrobber.item.inscribed_token.sign",
+    "sounds": [
+      "heartrobber:item/inscribed_token/sign1",
+      "heartrobber:item/inscribed_token/sign2",
+      "heartrobber:item/inscribed_token/sign3",
+      {
+        "name": "heartrobber:item/inscribed_token/sign1",
+        "pitch": 0.8
+      },
+      {
+        "name": "heartrobber:item/inscribed_token/sign2",
+        "pitch": 0.8
+      },
+      {
+        "name": "heartrobber:item/inscribed_token/sign3",
+        "pitch": 0.8
+      }
+    ]
+  },
   "block.ender_relay.charge": {
     "subtitle": "subtitles.heartrobber.block.ender_relay.charge",
     "sounds": [

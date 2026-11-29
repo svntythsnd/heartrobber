@@ -1,0 +1,1 @@
+$item modify entity @s container.$(Slot) {type:set_components,components:{"minecraft:lore":[{color:"gray",extra:$(extra),text:"$(name)/",italic:false}]}}

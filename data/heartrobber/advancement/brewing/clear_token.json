@@ -1,0 +1,22 @@
+{
+  "parent": "heartrobber:brewing/clear_inscriber",
+  "criteria": {
+    "place": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.heartrobber.brewing.clear_token.description"
+    },
+    "icon": {
+      "id": "minecraft:clock",
+      "components": {
+        "item_model": "heartrobber:token"
+      }
+    },
+    "title": {
+      "translate": "advancements.heartrobber.brewing.clear_token.title"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "heartrobber:item/signed_tag_and_inscriber"
+  }
+}

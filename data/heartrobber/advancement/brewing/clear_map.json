@@ -1,5 +1,5 @@
 {
-  "parent": "heartrobber:brewing/correction_fluid",
+  "parent": "heartrobber:brewing/clear_book",
   "criteria": {
     "place": {
       "trigger": "minecraft:impossible"

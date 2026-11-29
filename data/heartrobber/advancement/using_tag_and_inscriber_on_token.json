@@ -1,0 +1,41 @@
+{
+  "criteria": {
+    "consume_trigger": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "custom_data": {
+              "heartrobber:type": 4
+            }
+          }
+        },
+        "player": {
+	  "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "equipment": {
+              "mainhand": {
+                "predicates": {
+                  "minecraft:custom_data": {
+                    "heartrobber:type": 4
+                  }
+                }
+              },
+              "offhand": {
+                "predicates": {
+                  "minecraft:custom_data": {
+                    "heartrobber:type": 38
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards":  {
+    "function": "heartrobber:triggered/token/write"
+  }
+}

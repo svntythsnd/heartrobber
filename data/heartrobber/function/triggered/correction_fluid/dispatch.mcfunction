@@ -6,4 +6,6 @@ execute if items entity @s weapon.offhand #bundles unless items entity @s weapon
 execute if items entity @s weapon.offhand #terracotta[count={min:8}] unless items entity @s weapon.offhand terracotta if function heartrobber:triggered/correction_fluid/dispatch/terracotta run return 1
 execute if items entity @s weapon.offhand #heartrobber:stained_glass[count={min:8}] if function heartrobber:triggered/correction_fluid/dispatch/glass run return 1
 execute if items entity @s weapon.offhand #heartrobber:stained_glass_panes[count={min:8}] if function heartrobber:triggered/correction_fluid/dispatch/glass_pane run return 1
+execute if data entity @s equipment.offhand.components."minecraft:custom_data"{"heartrobber:type":4b}."heartrobber:signature" if function heartrobber:triggered/correction_fluid/dispatch/tag_and_inscriber run return 0
+execute if items entity @s weapon.offhand *[custom_data~{"heartrobber:type":39b}] if function heartrobber:triggered/correction_fluid/dispatch/inscribed_token run return 0
 execute if function heartrobber:triggered/correction_fluid/dispatch/mob run return 0

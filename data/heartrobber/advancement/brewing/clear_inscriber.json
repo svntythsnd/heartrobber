@@ -1,0 +1,22 @@
+{
+  "parent": "heartrobber:brewing/correction_fluid",
+  "criteria": {
+    "place": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.heartrobber.brewing.clear_inscriber.description"
+    },
+    "icon": {
+      "id": "minecraft:clock",
+      "components": {
+        "item_model": "heartrobber:signed_tag_and_inscriber"
+      }
+    },
+    "title": {
+      "translate": "advancements.heartrobber.brewing.clear_inscriber.title"
+    }
+  }
+}

@@ -37,3 +37,5 @@
 35: music_disc_dog
 36: blank_disc
 37: hammer
+38: token
+39: inscribed_token
