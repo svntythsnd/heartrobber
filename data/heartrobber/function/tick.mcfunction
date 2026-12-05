@@ -1,3 +1,4 @@
+execute as @a unless score @s heartrobber_left matches 0 at @s run function heartrobber:on_join
 function heartrobber:tick/health_default
 function heartrobber:tick/death_trigger
 function heartrobber:tick/revive_check

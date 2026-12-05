@@ -1,2 +1,2 @@
-data modify storage heartrobber:temp compat_queue[0].components."minecraft:consumable".sound set value "entity.generic.eat"
-function heartrobber:triggered/compat/finalize with storage heartrobber:temp compat_queue[0]
+data modify storage heartrobber:temp compat.queue[0].components."minecraft:consumable".sound set value "entity.generic.eat"
+function heartrobber:triggered/compat/finalize with storage heartrobber:temp compat.queue[0]

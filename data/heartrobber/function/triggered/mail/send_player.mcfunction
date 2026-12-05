@@ -7,7 +7,11 @@ data remove storage heartrobber:mail temp.x
 data remove storage heartrobber:mail temp.y
 data remove storage heartrobber:mail temp.z
 data remove storage heartrobber:mail temp.id
+data remove storage heartrobber:mail temp.UUID
+data remove storage heartrobber:mail temp.location
+data remove storage heartrobber:mail temp.custom_data
 data modify storage heartrobber:mail envelopes prepend from storage heartrobber:mail temp
+data modify storage heartrobber:mail temp.location set value "storage heartrobber:mail temp.sender set"
 $execute as @p[name="$(recipient)"] run return run function heartrobber:triggered/mail/send_append {recipient:"$(recipient)"}
 data modify storage heartrobber:mail temp.leading_rec_char set string storage heartrobber:mail temp.recipient 0 1
 execute unless data storage heartrobber:mail temp{leading_rec_char:"$"} run return 0

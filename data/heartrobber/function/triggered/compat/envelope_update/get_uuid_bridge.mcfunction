@@ -1,0 +1,1 @@
+return run function heartrobber:triggered/compat/envelope_update/get_uuid with storage heartrobber:temp card

@@ -1,1 +1,1 @@
-execute if data storage heartrobber:temp compat_queue[0] run function heartrobber:triggered/compat/filter
+execute if data storage heartrobber:temp compat.queue[0] run function heartrobber:triggered/compat/filter

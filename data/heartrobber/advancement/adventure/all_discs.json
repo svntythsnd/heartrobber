@@ -18,7 +18,7 @@
       "conditions": {
         "items": [
           {
-            "predicate": {
+            "predicates": {
               "custom_data": {
                 "heartrobber:type": 35
               }
@@ -57,8 +57,8 @@
         ]
       },
       "trigger": "minecraft:inventory_changed"
-    }
-,    "mall": {
+    },
+    "mall": {
       "conditions": {
         "items": [
           {

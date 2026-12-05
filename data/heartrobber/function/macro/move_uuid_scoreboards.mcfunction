@@ -1,0 +1,2 @@
+$execute if score $(name) heartrobber_left matches 0.. run function heartrobber:macro/move_uuid_super {name:"$(name)"}
+$function heartrobber:macro/move_uuid_scoreboards_internal {old_name:"$(old_name)",name:"$(name)"}

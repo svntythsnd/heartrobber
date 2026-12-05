@@ -1,0 +1,2 @@
+data remove storage heartrobber:temp compat_queue
+scoreboard objectives remove heartrobber_mail_cooldown

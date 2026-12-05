@@ -1,1 +1,2 @@
+$execute if data storage heartrobber:names "$(UUID)" unless data storage heartrobber:names {"$(UUID)":"$(name)"} run function heartrobber:macro/move_uuid {UUID:$(UUID),name:"$(name)"}
 $data modify storage heartrobber:names "$(UUID)" set value "$(name)"

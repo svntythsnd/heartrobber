@@ -1,0 +1,1 @@
+advancement revoke @s only heartrobber:adventure/all_discs dog
