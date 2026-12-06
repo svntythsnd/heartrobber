@@ -10,8 +10,8 @@
               "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:binomial",
-                "n": 2,
-                "p": 0.4
+                "n": 3,
+                "p": 0.3
               },
               "add": true
             },
@@ -27,7 +27,7 @@
             {
               "type": "minecraft:limit_count",
               "limit": {
-                "max": 3
+                "max": 4
               }
             }
           ]

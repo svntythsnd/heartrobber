@@ -12,32 +12,8 @@
               "name": "minecraft:gravel"
             },
             {
-              "type": "minecraft:alternatives",
-              "children": [
-                {
-                  "type": "minecraft:item",
-                  "name": "minecraft:red_sand",
-                  "condition": {
-                    "type": "minecraft:location_check",
-                    "predicate": {
-                      "biomes": "#minecraft:is_badlands"
-                    }
-                  }
-                },
-                {
-                  "type": "minecraft:item",
-                  "name": "minecraft:sand"
-                }
-              ],
-              "modifier": {
-                "type": "minecraft:apply_bonus",
-                "enchantment": "minecraft:fortune",
-                "formula": "minecraft:binomial_with_bonus_count",
-                "parameters": {
-                  "extra": 0,
-                  "probability": 0.1
-                }
-              },
+              "type": "minecraft:loot_table",
+              "value": "heartrobber:crush_to_sand",
               "condition": {
                 "type": "minecraft:match_tool",
                 "predicate": {
