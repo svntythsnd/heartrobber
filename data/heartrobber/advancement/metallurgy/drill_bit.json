@@ -1,0 +1,22 @@
+{
+  "parent": "heartrobber:metallurgy/root",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.heartrobber.metallurgy.drill_bit.description"
+    },
+    "icon": {
+      "id": "minecraft:clock",
+      "components": {
+        "item_model": "heartrobber:drill_bit"
+      }
+    },
+    "title": {
+      "translate": "advancements.heartrobber.metallurgy.drill_bit.title"
+    }
+  }
+}

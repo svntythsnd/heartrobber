@@ -1,0 +1,1 @@
+$summon item ~ ~ ~ {Tags:["enhanced_pots.true_item"],Motion:$(Motion),Item:{id:"$(id)",count:$(count),components:$(components)}}

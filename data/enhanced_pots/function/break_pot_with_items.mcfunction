@@ -11,6 +11,7 @@ tag @n[type=minecraft:item,nbt={Item:{id:"minecraft:decorated_pot",components:{"
 
 # if the pot was shattered with a tool, summon the pot's items from the armor stand's item_count
 execute store result storage enhanced_pots:broken_pot_data item.count int 1 run scoreboard players get @s enhanced_pots.item_count
-execute unless entity @n[type=minecraft:item,tag=enhanced_pots.true_pot,distance=..1] if score @s enhanced_pots.item_count matches 1.. run function enhanced_pots:modify_pot_inventory with storage enhanced_pots:broken_pot_data item
 
-execute if entity @n[type=minecraft:item,tag=enhanced_pots.true_pot,distance=..1] run function enhanced_pots:break_pot_with_brush
+execute if entity @n[type=minecraft:item,tag=enhanced_pots.true_pot,distance=..1] run return run function enhanced_pots:break_pot_with_brush
+
+execute if score @s enhanced_pots.item_count matches 1.. run function enhanced_pots:modify_pot_inventory with storage enhanced_pots:broken_pot_data item

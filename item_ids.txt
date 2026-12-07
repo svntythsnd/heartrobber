@@ -39,3 +39,4 @@
 37: hammer
 38: token
 39: inscribed_token
+40: drill_bit

@@ -1,0 +1,17 @@
+{
+  "values": [
+    "minecraft:barrier",
+    "minecraft:bedrock",
+    "minecraft:crying_obsidian",
+    "minecraft:end_portal_frame",
+    "minecraft:grindstone",
+    "minecraft:light",
+    "minecraft:lodestone",
+    "minecraft:nether_portal",
+    "minecraft:obsidian",
+    "minecraft:piston_head",
+    "minecraft:reinforced_deepslate",
+    "minecraft:respawn_anchor",
+    "minecraft:structure_void"
+  ]
+}
