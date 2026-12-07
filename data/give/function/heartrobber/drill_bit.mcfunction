@@ -1,0 +1,1 @@
+give @s clock[item_model="heartrobber:drill_bit",item_name={translate:item.heartrobber.drill_bit,fallback:item.heartrobber.drill_bit},max_damage=250,damage=0,max_stack_size=1,repairable={items:repeating_command_block},custom_data={"heartrobber:type":40b}]
