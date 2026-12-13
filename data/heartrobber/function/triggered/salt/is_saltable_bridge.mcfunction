@@ -1,0 +1,1 @@
+return run function heartrobber:triggered/salt/is_saltable with storage heartrobber:temp saltables

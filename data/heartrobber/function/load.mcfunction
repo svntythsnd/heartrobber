@@ -1,3 +1,4 @@
+function heartrobber:load/saltables
 function heartrobber:load/scoreboards
 function heartrobber:load/storage
 function heartrobber:load/schema_update

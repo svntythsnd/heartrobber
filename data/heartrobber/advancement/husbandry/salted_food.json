@@ -1,0 +1,22 @@
+{
+  "parent": "heartrobber:husbandry/bottled_salt",
+  "criteria": {
+    "salt_food": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.heartrobber.husbandry.salted_food.description"
+    },
+    "icon": {
+      "id": "minecraft:clock",
+      "components": {
+        "item_model": "heartrobber:salted_caramel"
+      }
+    },
+    "title": {
+      "translate": "advancements.heartrobber.husbandry.salted_food.title"
+    }
+  }
+}

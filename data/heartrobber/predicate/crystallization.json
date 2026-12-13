@@ -1,29 +1,63 @@
 {
-  "type": "minecraft:location_check",
-  "predicate": {
-    "biomes": [
-      "minecraft:deep_frozen_ocean",
-      "minecraft:frozen_ocean",
-      "minecraft:frozen_peaks",
-      "minecraft:frozen_river",
-      "minecraft:grove",
-      "minecraft:ice_caves",
-      "minecraft:ice_spikes",
-      "minecraft:jagged_peaks",
-      "minecraft:snowy_beach",
-      "minecraft:snowy_plains",
-      "minecraft:snowy_slopes",
-      "minecraft:snowy_taiga"
-    ],
-    "light": {
-      "light": {
-        "min": 0,
-        "max": 8
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "minecraft:slots": {
+          "contents": {
+            "items": "minecraft:honey_bottle"
+          }
+        }
       }
     },
-    "fluid": {
-      "fluids": "minecraft:water"
+    {
+      "type": "minecraft:inverted",
+      "term": {
+        "type": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "minecraft:slots": {
+            "contents": {
+              "predicates": {
+                "minecraft:custom_data": {
+                  "heartrobber:type": 22
+                }
+              }
+            }
+          }
+        }
+      }
     },
-    "smokey": true
-  }
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "biomes": [
+          "minecraft:deep_frozen_ocean",
+          "minecraft:frozen_ocean",
+          "minecraft:frozen_peaks",
+          "minecraft:frozen_river",
+          "minecraft:grove",
+          "minecraft:ice_caves",
+          "minecraft:ice_spikes",
+          "minecraft:jagged_peaks",
+          "minecraft:snowy_beach",
+          "minecraft:snowy_plains",
+          "minecraft:snowy_slopes",
+          "minecraft:snowy_taiga"
+        ],
+        "light": {
+          "light": {
+            "min": 0,
+            "max": 8
+          }
+        },
+        "fluid": {
+          "fluids": "minecraft:water"
+        },
+        "smokey": true
+      }
+    }
+  ]
 }

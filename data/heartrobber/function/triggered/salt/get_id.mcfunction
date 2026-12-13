@@ -1,0 +1,2 @@
+execute unless data entity @s equipment.offhand.components."minecraft:custom_data"."heartrobber:type" run return run data modify storage heartrobber:temp saltables.id set from entity @s equipment.offhand.id
+data modify storage heartrobber:temp saltables.id set from entity @s equipment.offhand.components."minecraft:custom_data"."heartrobber:type"

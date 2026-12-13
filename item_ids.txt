@@ -40,3 +40,5 @@
 38: token
 39: inscribed_token
 40: drill_bit
+41: bottled_salt
+42: salt

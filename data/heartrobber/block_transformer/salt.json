@@ -1,0 +1,86 @@
+[
+  {
+    "block_state_provider": {
+      "type": "minecraft:rule_based",
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:infested_chiseled_stone_bricks"
+          },
+          "then": {
+            "id": "minecraft:chiseled_stone_bricks"
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:infested_cobblestone"
+          },
+          "then": {
+            "id": "minecraft:cobblestone"
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:infested_cracked_stone_bricks"
+          },
+          "then": {
+            "id": "minecraft:cracked_stone_bricks"
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:infested_deepslate"
+          },
+          "then": {
+            "id": "minecraft:deepslate"
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:infested_mossy_stone_bricks"
+          },
+          "then": {
+            "id": "minecraft:mossy_stone_bricks"
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:infested_stone"
+          },
+          "then": {
+            "id": "minecraft:stone"
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:infested_stone_bricks"
+          },
+          "then": {
+            "id": "minecraft:stone_bricks"
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:mud"
+          },
+          "then": {
+            "id": "minecraft:dirt"
+          }
+        }
+      ]
+    },
+    "particle": "wax_off",
+    "consume_on_use": true,
+    "sound": {
+      "sound_id": "heartrobber:item.salt.treat_block"
+    }
+  }
+]

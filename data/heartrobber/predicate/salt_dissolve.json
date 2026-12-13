@@ -1,0 +1,93 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:location_check",
+      "predicate": {
+        "fluid": {
+          "fluids": "minecraft:water"
+        }
+      }
+    },
+    {
+      "type": "minecraft:any_of",
+      "terms": [
+        {
+          "type": "minecraft:inverted",
+          "term": {
+            "type": "minecraft:any_of",
+            "terms": [
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "#heartrobber:salt_dissolve/fast"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "#heartrobber:salt_dissolve/moderate"
+                }
+              },
+              {
+                "type": "minecraft:location_check",
+                "predicate": {
+                  "biomes": "#heartrobber:salt_dissolve/slow"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#heartrobber:salt_dissolve/fast"
+              }
+            },
+            {
+              "type": "minecraft:random_chance",
+              "chance": 0.6
+            }
+          ]
+        },
+        {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#heartrobber:salt_dissolve/moderate"
+              }
+            },
+            {
+              "type": "minecraft:random_chance",
+              "chance": 0.4
+            }
+          ]
+        },
+        {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "biomes": "#heartrobber:salt_dissolve/slow"
+              }
+            },
+            {
+              "type": "minecraft:random_chance",
+              "chance": 0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "minecraft:random_chance",
+      "chance": 0.05
+    }
+  ]
+}

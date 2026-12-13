@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "consume_trigger": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "custom_data": {
+              "heartrobber:type": 42
+            }
+          }
+        }
+      }
+    }
+  },
+  "rewards":  {
+    "function": "heartrobber:triggered/salt/salt"
+  }
+}

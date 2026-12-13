@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": "minecraft:potion",
+  "cookingtime": 200,
+  "result": {
+    "components": {
+      "potion_contents": {
+	"custom_name": "heartrobber.salt"
+      },
+      "item_model": "heartrobber:bottled_salt",
+      "use_remainder": "minecraft:glass_bottle",
+      "custom_data": {
+        "heartrobber:type": 41,
+        "heartrobber:on_throw": "heartrobber:throwables/bottled_solid",
+        "heartrobber:thrown_item": {
+          "id": "minecraft:clock",
+          "components": {
+            "item_name": {"translate": "item.heartrobber.salt", "fallback": "item.heartrobber.salt"},
+            "item_model": "heartrobber:salt",
+            "custom_data": {
+              "heartrobber:type": 42
+            },
+            "block_transformer": "heartrobber:salt",
+            "consumable": {
+             "consume_seconds": 3.40282347e+38
+            }
+          }
+        }
+      },
+      "tooltip_display": {
+        "hidden_components": [
+          "potion_contents"
+        ]
+      }
+    },
+    "id": "minecraft:splash_potion"
+  }
+}

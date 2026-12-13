@@ -11,6 +11,7 @@ function heartrobber:tick/chunkloader_look
 function heartrobber:tick/chunkloader_work
 execute as @a[gamemode=!spectator] run function heartrobber:tick/holdables
 function heartrobber:tick/honey_crystallize
+execute as @e[type=item] if items entity @s contents *[custom_data~{"heartrobber:type":42b}] at @s run function heartrobber:tick/salt
 function heartrobber:tick/armor_stand_break_small
 function heartrobber:tick/armor_stand_break
 function heartrobber:tick/glass_frames

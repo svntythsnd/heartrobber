@@ -1,0 +1,16 @@
+data modify storage heartrobber:saltables "minecraft:cooked_porkchop" set value {nutrition:8,saturation:12.8f}
+data modify storage heartrobber:saltables "minecraft:cooked_steak" set value {nutrition:8,saturation:12.8f}
+data modify storage heartrobber:saltables "minecraft:rabbit_stew" set value {nutrition:16,saturation:18.4f}
+data modify storage heartrobber:saltables "minecraft:cooked_mutton" set value {nutrition:6,saturation:9.6f}
+data modify storage heartrobber:saltables "minecraft:cooked_salmon" set value {nutrition:6,saturation:9.6f}
+data modify storage heartrobber:saltables "minecraft:cooked_chicken" set value {nutrition:6,saturation:7.2f}
+data modify storage heartrobber:saltables "minecraft:beetroot_soup" set value {nutrition:9,saturation:7.2f}
+data modify storage heartrobber:saltables "minecraft:mushroom_stew" set value {nutrition:6,saturation:7.2f}
+data modify storage heartrobber:saltables "minecraft:suspicious_stew" set value {nutrition:6,saturation:7.2f}
+data modify storage heartrobber:saltables "minecraft:cooked_rabbit" set value {nutrition:5,saturation:6.0f}
+data modify storage heartrobber:saltables "minecraft:cooked_cod" set value {nutrition:5,saturation:6.0f}
+data modify storage heartrobber:saltables "minecraft:baked_potato" set value {nutrition:5,saturation:6.0f}
+data modify storage heartrobber:saltables "minecraft:beetroot" set value {nutrition:1,saturation:1.2f}
+data modify storage heartrobber:saltables 32 set value {}
+data modify storage heartrobber:saltables 33 set value {}
+data modify storage heartrobber:saltables 34 set value {}

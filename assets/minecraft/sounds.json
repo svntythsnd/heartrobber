@@ -8,8 +8,8 @@
       },
       {
         "name": "heartrobber:music/deeper_pt1",
-        "stream": true,
-        "volume": 0.4
+        "volume": 0.4,
+        "stream": true
       }
     ]
   },
@@ -19,6 +19,17 @@
         "name": "heartrobber:music/deeper_pt2",
         "volume": 0.4,
         "stream": true
+      }
+    ]
+  },
+  "block.water.evaporate": {
+    "subtitle": "subtitles.block.fire.extinguish",
+    "sounds": [
+      {
+        "type": "event",
+        "name": "minecraft:block.fire.extinguish",
+        "pitch": 2.6,
+        "volume": 0.5
       }
     ]
   }

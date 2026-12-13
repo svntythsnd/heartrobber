@@ -34,7 +34,8 @@
   ],
   "rewards": {
     "recipes": [
-      "heartrobber:berry_salad"
+      "heartrobber:berry_salad",
+      "heartrobber:glow_berry_salad"
     ]
   }
 }

@@ -1,0 +1,1 @@
+$summon item ~ ~ ~ {Owner:$(UUID),Item:{id:"$(id)",components:$(components)}}

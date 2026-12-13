@@ -1,0 +1,47 @@
+{
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:clock",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {"translate": "item.heartrobber.salt", "fallback": "item.heartrobber.salt"},
+                "item_model": "heartrobber:salt",
+                "custom_data": {
+                  "heartrobber:type": 42
+                },
+                "block_transformer": "heartrobber:salt",
+                "consumable": {
+                 "consume_seconds": 3.40282347e+38
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:binomial",
+                "n": 3,
+                "p": 0.07
+              }
+            },
+            {
+              "type": "minecraft:apply_bonus",
+              "enchantment": "minecraft:fortune",
+              "formula": "minecraft:binomial_with_bonus_count",
+              "parameters": {
+                "extra": 0,
+                "probability": 0.12
+              }
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "heartrobber:salt_bearing"
+}

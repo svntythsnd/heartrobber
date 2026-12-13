@@ -592,5 +592,138 @@
         "stream": true
       }
     ]
+  },
+  "item.salt.treat_block": {
+    "subtitle": "subtitles.heartrobber.item.salt.dissolve",
+    "sounds": [
+      "heartrobber:item/salt/dissolve1",
+      "heartrobber:item/salt/dissolve2",
+      "heartrobber:item/salt/dissolve3",
+      "heartrobber:item/salt/dissolve4",
+      {
+        "name": "heartrobber:item/salt/dissolve1",
+        "pitch": 0.9
+      },
+      {
+        "name": "heartrobber:item/salt/dissolve2",
+        "pitch": 0.9
+      },
+      {
+        "name": "heartrobber:item/salt/dissolve3",
+        "pitch": 0.9
+      },
+      {
+        "name": "heartrobber:item/salt/dissolve4",
+        "pitch": 0.9
+      },
+      {
+        "name": "heartrobber:item/salt/dissolve1",
+        "pitch": 1.1
+      },
+      {
+        "name": "heartrobber:item/salt/dissolve2",
+        "pitch": 1.1
+      },
+      {
+        "name": "heartrobber:item/salt/dissolve3",
+        "pitch": 1.1
+      },
+      {
+        "name": "heartrobber:item/salt/dissolve4",
+        "pitch": 1.1
+      }
+    ]
+  },
+  "item.salt.dissolve": {
+    "subtitle": "subtitles.heartrobber.item.salt.dissolve",
+    "sounds": [
+      {
+        "type": "event",
+        "name": "heartrobber:item.salt.treat_block",
+        "volume": 0.5
+      }
+    ]
+  },
+  "item.salt.melt": {
+    "subtitle": "subtitles.heartrobber.item.salt.melt",
+    "sounds": [
+      "heartrobber:item/salt/melt1",
+      "heartrobber:item/salt/melt2",
+      "heartrobber:item/salt/melt3",
+      {
+        "name": "heartrobber:item/salt/melt1",
+        "pitch": 0.9
+      },
+      {
+        "name": "heartrobber:item/salt/melt2",
+        "pitch": 0.9
+      },
+      {
+        "name": "heartrobber:item/salt/melt3",
+        "pitch": 0.9
+      },
+      {
+        "name": "heartrobber:item/salt/melt1",
+        "pitch": 1.1
+      },
+      {
+        "name": "heartrobber:item/salt/melt2",
+        "pitch": 1.1
+      },
+      {
+        "name": "heartrobber:item/salt/melt3",
+        "pitch": 1.1
+      }
+    ]
+  },
+  "item.salt.salt": {
+    "subtitle": "subtitles.heartrobber.item.salt.salt",
+    "sounds": [
+      "heartrobber:item/salt/salt1",
+      "heartrobber:item/salt/salt2",
+      "heartrobber:item/salt/salt3",
+      "heartrobber:item/salt/salt4",
+      "heartrobber:item/salt/salt5",
+      {
+        "name": "heartrobber:item/salt/salt1",
+        "pitch": 0.9
+      },
+      {
+        "name": "heartrobber:item/salt/salt2",
+        "pitch": 0.9
+      },
+      {
+        "name": "heartrobber:item/salt/salt3",
+        "pitch": 0.9
+      },
+      {
+        "name": "heartrobber:item/salt/salt4",
+        "pitch": 0.9
+      },
+      {
+        "name": "heartrobber:item/salt/salt5",
+        "pitch": 0.9
+      },
+      {
+        "name": "heartrobber:item/salt/salt1",
+        "pitch": 1.1
+      },
+      {
+        "name": "heartrobber:item/salt/salt2",
+        "pitch": 1.1
+      },
+      {
+        "name": "heartrobber:item/salt/salt3",
+        "pitch": 1.1
+      },
+      {
+        "name": "heartrobber:item/salt/salt4",
+        "pitch": 1.1
+      },
+      {
+        "name": "heartrobber:item/salt/salt5",
+        "pitch": 1.1
+      }
+    ]
   }
 }

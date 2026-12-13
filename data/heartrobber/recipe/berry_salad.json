@@ -1,6 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
+  "group": "berry_salad",
   "ingredients": [
     "minecraft:test_block",
     "minecraft:sweet_berries",
