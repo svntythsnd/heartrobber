@@ -1,7 +1,7 @@
 {
   "type": "minecraft:campfire_cooking",
   "ingredient": "minecraft:potion",
-  "cookingtime": 200,
+  "cookingtime": 600,
   "result": {
     "components": {
       "potion_contents": {
