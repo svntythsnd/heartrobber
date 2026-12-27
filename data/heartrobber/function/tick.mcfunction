@@ -1,4 +1,5 @@
 execute as @a unless score @s heartrobber_left matches 0 at @s run function heartrobber:on_join
+function heartrobber:tick/mineral_ore
 function heartrobber:tick/health_default
 function heartrobber:tick/death_trigger
 function heartrobber:tick/revive_check
@@ -25,5 +26,5 @@ function heartrobber:tick/throwables
 function heartrobber:tick/trees
 function heartrobber:tick/intercept_mooshroom
 function heartrobber:tick/dispenser
-function heartrobber:tick/clear_cache
+execute as @e[type=item] if items entity @s contents *[custom_data~{"heartrobber:temp":1b}] run kill @s
 function heartrobber:tick/persistent_hearts

@@ -10,6 +10,12 @@
             {
               "type": "minecraft:fill_player_head",
               "entity": "this"
+            },
+            {
+              "type": "minecraft:set_custom_data",
+              "tag": {
+                "heartrobber:temp": true
+              }
             }
           ]
         }

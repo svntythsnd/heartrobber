@@ -42,3 +42,5 @@
 40: drill_bit
 41: bottled_salt
 42: salt
+43: <blank>
+44: mineral_ore_drop_mediator

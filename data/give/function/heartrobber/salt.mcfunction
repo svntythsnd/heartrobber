@@ -1,1 +1,1 @@
-give @s minecraft:clock[item_name={translate:item.heartrobber.salt,fallback:item.heartrobber.salt},item_model="heartrobber:salt",custom_data={"heartrobber:type":42b},block_transformer="heartrobber:salt",consumable={consume_seconds:3.40282347e+38}]
+give @s minecraft:clock[item_name={translate:item.heartrobber.salt,fallback:item.heartrobber.salt},provides_trim_material="heartrobber:salt",item_model="heartrobber:salt",custom_data={"heartrobber:type":42b},block_transformer="heartrobber:salt",consumable={consume_seconds:3.40282347e+38}]

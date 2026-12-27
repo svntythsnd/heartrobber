@@ -19,6 +19,13 @@
       {
         "model": {
           "type": "minecraft:model",
+          "model": "heartrobber:item/chainmail_boots_salt_trim"
+        },
+        "when": "heartrobber:salt"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
           "model": "minecraft:item/chainmail_boots_quartz_trim"
         },
         "when": "minecraft:quartz"

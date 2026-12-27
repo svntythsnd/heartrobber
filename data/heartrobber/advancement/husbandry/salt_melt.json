@@ -1,0 +1,22 @@
+{
+  "parent": "heartrobber:husbandry/bottled_salt",
+  "criteria": {
+    "melt": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.heartrobber.husbandry.salt_melt.description"
+    },
+    "icon": {
+      "id": "minecraft:clock",
+      "components": {
+        "item_model": "heartrobber:salt"
+      }
+    },
+    "title": {
+      "translate": "advancements.heartrobber.husbandry.salt_melt.title"
+    }
+  }
+}

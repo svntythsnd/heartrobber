@@ -1,0 +1,40 @@
+{
+  "parent": "heartrobber:husbandry/dehydrate_mud",
+  "criteria": {
+    "bottled_salt": {
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:match_block",
+              "blocks": "#heartrobber:infested"
+            },
+            {
+              "type": "minecraft:match_tool",
+              "predicate": {
+                "predicates": {
+                  "minecraft:custom_data": {
+                    "heartrobber:type": 42
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      "trigger": "minecraft:item_used_on_block"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.heartrobber.husbandry.deinfest.description"
+    },
+    "icon": {
+      "id": "minecraft:stone_bricks"
+    },
+    "title": {
+      "translate": "advancements.heartrobber.husbandry.deinfest.title"
+    }
+  }
+}

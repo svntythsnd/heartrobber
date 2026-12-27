@@ -38,6 +38,12 @@
          "material": "heartrobber:steel"
       },
       "palette": "heartrobber:trim/steel_darker"
+    },
+    {
+      "when": {
+         "material": "heartrobber:salt"
+      },
+      "palette": "minecraft:trim/salt_darker"
     }
   ]
 }

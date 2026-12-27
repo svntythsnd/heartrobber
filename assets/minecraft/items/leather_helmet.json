@@ -31,6 +31,19 @@
       {
         "model": {
           "type": "minecraft:model",
+          "model": "heartrobber:item/leather_helmet_salt_trim",
+          "tints": [
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            }
+          ]
+        },
+        "when": "heartrobber:salt"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
           "model": "minecraft:item/leather_helmet_quartz_trim",
           "tints": [
             {

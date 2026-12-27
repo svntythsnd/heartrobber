@@ -1,5 +1,8 @@
 function heartrobber:triggered/compat/start
 
+clear @s *[custom_data~{"heartrobber:type":11b}]
+clear @s *[custom_data~{"heartrobber:type":44b}]
+
 execute if items entity @s container.* stone_pickaxe[!custom_data~{"heartrobber:type":37b}] run advancement grant @s only minecraft:story/upgrade_tools
 execute if items entity @s container.* iron_pickaxe[!custom_data~{"heartrobber:type":37b}] run advancement grant @s only minecraft:story/iron_tools
 

@@ -19,6 +19,13 @@
       {
         "model": {
           "type": "minecraft:model",
+          "model": "heartrobber:item/copper_leggings_salt_trim"
+        },
+        "when": "heartrobber:salt"
+      },
+      {
+        "model": {
+          "type": "minecraft:model",
           "model": "minecraft:item/copper_leggings_quartz_trim"
         },
         "when": "minecraft:quartz"

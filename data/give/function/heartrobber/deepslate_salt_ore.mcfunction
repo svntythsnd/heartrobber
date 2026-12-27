@@ -1,0 +1,1 @@
+give @s polished_deepslate_slab[block_state={type:double,waterlogged:"true"},item_model="heartrobber:deepslate_salt_ore",item_name={translate:block.heartrobber.deepslate_salt_ore,fallback:block.heartrobber.deepslate_salt_ore}]

@@ -1,0 +1,38 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "type": "bottom"
+      },
+      "apply": {
+        "model": "minecraft:block/diorite_slab"
+      }
+    },
+    {
+      "when": {
+        "type": "top"
+      },
+      "apply": {
+        "model": "minecraft:block/diorite_slab_top"
+      }
+    },
+    {
+      "when": {
+        "type": "double",
+        "waterlogged": "false"
+      },
+      "apply": {
+        "model": "minecraft:block/diorite"
+      }
+    },
+    {
+      "when": {
+        "type": "double",
+        "waterlogged": "true"
+      },
+      "apply": {
+        "model": "heartrobber:block/salt_ore"
+      }
+    }
+  ]
+}

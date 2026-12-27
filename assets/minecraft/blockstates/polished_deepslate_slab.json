@@ -1,0 +1,38 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "type": "bottom"
+      },
+      "apply": {
+        "model": "minecraft:block/polished_deepslate_slab"
+      }
+    },
+    {
+      "when": {
+        "type": "top"
+      },
+      "apply": {
+        "model": "minecraft:block/polished_deepslate_slab_top"
+      }
+    },
+    {
+      "when": {
+        "type": "double",
+        "waterlogged": "false"
+      },
+      "apply": {
+        "model": "minecraft:block/polished_deepslate"
+      }
+    },
+    {
+      "when": {
+        "type": "double",
+        "waterlogged": "true"
+      },
+      "apply": {
+        "model": "heartrobber:block/deepslate_salt_ore"
+      }
+    }
+  ]
+}

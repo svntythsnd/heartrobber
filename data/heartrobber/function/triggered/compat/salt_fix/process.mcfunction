@@ -1,0 +1,2 @@
+data modify storage heartrobber:temp compat.queue[0].components."minecraft:provides_trim_material" set value "heartrobber:salt"
+function heartrobber:triggered/compat/finalize with storage heartrobber:temp compat.queue[0]

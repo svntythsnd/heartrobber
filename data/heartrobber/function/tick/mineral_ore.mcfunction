@@ -1,0 +1,1 @@
+execute as @e[type=item] if items entity @s contents *[custom_data~{"heartrobber:type":44b}] at @s run function heartrobber:triggered/mineral_ore

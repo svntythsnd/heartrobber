@@ -1,0 +1,1 @@
+give @s diorite_slab[block_state={type:double,waterlogged:"true"},item_model="heartrobber:salt_ore",item_name={translate:block.heartrobber.salt_ore,fallback:block.heartrobber.salt_ore}]

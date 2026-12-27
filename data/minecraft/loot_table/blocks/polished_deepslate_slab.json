@@ -1,0 +1,99 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:clock",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "custom_data": {
+                  "heartrobber:type": 44,
+                  "heartrobber:silk_touch": false
+                },
+                "item_model": "minecraft:air"
+              }
+            },
+            {
+              "type": "minecraft:set_custom_data",
+              "tag": {
+                "heartrobber:silk_touch": true
+              },
+              "condition": {
+                "type": "minecraft:any_of",
+                "terms": [
+                  "minecraft:tool/can_silk_touch",
+                  {
+                    "type": "minecraft:inverted",
+                    "term": {
+                      "type": "minecraft:entity_properties",
+                      "entity": "this",
+                      "predicate": {
+                        "minecraft:entity_type": "minecraft:player"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "condition": {
+        "type": "minecraft:match_block",
+        "blocks": "minecraft:polished_deepslate_slab",
+        "state": {
+          "type": "double",
+          "waterlogged": "true"
+        }
+      },
+      "rolls": 1
+    },
+    {
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:loot_table",
+              "value": "heartrobber:blocks/deepslate_salt_ore",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "minecraft:polished_deepslate_slab",
+                "state": {
+                  "type": "double",
+                  "waterlogged": "true"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "modifier": [
+                {
+                  "type": "minecraft:set_count",
+                  "condition": {
+                    "type": "minecraft:match_block",
+                    "blocks": "minecraft:polished_deepslate_slab",
+                    "state": {
+                      "type": "double"
+                    }
+                  },
+                  "count": 2
+                },
+                {
+                  "type": "minecraft:explosion_decay"
+                }
+              ],
+              "name": "minecraft:polished_deepslate_slab"
+            }
+          ]
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "minecraft:blocks/polished_deepslate_slab"
+}

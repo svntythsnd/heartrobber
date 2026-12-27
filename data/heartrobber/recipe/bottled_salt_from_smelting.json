@@ -15,6 +15,7 @@
         "heartrobber:thrown_item": {
           "id": "minecraft:clock",
           "components": {
+            "provides_trim_material": "heartrobber:salt",
             "item_name": {"translate": "item.heartrobber.salt", "fallback": "item.heartrobber.salt"},
             "item_model": "heartrobber:salt",
             "custom_data": {
