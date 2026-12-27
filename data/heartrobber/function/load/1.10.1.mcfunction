@@ -1,0 +1,1 @@
+data remove storage heartrobber:saltables "minecraft:cooked_steak"

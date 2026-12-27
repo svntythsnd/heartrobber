@@ -1,5 +1,5 @@
 data modify storage heartrobber:saltables "minecraft:cooked_porkchop" set value {nutrition:8,saturation:12.8f}
-data modify storage heartrobber:saltables "minecraft:cooked_steak" set value {nutrition:8,saturation:12.8f}
+data modify storage heartrobber:saltables "minecraft:cooked_beef" set value {nutrition:8,saturation:12.8f}
 data modify storage heartrobber:saltables "minecraft:rabbit_stew" set value {nutrition:16,saturation:18.4f}
 data modify storage heartrobber:saltables "minecraft:cooked_mutton" set value {nutrition:6,saturation:9.6f}
 data modify storage heartrobber:saltables "minecraft:cooked_salmon" set value {nutrition:6,saturation:9.6f}
