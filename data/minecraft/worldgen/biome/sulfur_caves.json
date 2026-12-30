@@ -93,7 +93,9 @@
       "minecraft:lake_lava_underground",
       "minecraft:lake_lava_surface",
       "minecraft:rooted_sulfur_spring",
-      "minecraft:sulfur_pool"
+      "minecraft:sulfur_pool",
+      "heartrobber:pond",
+      "heartrobber:pond_underground"
     ],
     [
       "minecraft:amethyst_geode"

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "minecraft:spruce_on_snow",
+  "features": [
+    {
+      "chance": 0.33333334,
+      "feature": "minecraft:pine_on_snow"
+    },
+    {
+      "chance": 0.02,
+      "feature": "heartrobber:dying_tree/spruce_on_snow"
+    },
+    {
+      "chance": 0.01,
+      "feature": "heartrobber:dying_tree/pine_on_snow"
+    }
+  ]
+}

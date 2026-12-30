@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "minecraft:oak_checked",
+  "features": [
+    {
+      "chance": 0.02,
+      "feature": "heartrobber:dying_tree/oak"
+    },
+    {
+      "chance": 0.1,
+      "feature": "minecraft:fancy_oak_checked"
+    }
+  ]
+}

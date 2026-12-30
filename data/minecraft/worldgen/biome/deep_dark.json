@@ -36,7 +36,10 @@
   },
   "features": [
     [],
-    [],
+    [
+      "heartrobber:pond",
+      "heartrobber:pond_underground"
+    ],
     [
       "minecraft:amethyst_geode"
     ],
