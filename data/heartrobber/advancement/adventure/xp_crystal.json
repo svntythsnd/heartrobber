@@ -1,0 +1,25 @@
+{
+  "parent": "heartrobber:adventure/experience_bottle",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.heartrobber.adventure.xp_crystal.description"
+    },
+    "icon": {
+      "id": "minecraft:clock",
+      "components": {
+        "item_model": "heartrobber:xp_crystal",
+        "max_damage": 500,
+        "damage": 499,
+        "max_stack_size": 1
+      }
+    },
+    "title": {
+      "translate": "advancements.heartrobber.adventure.xp_crystal.title"
+    }
+  }
+}

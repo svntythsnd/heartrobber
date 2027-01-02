@@ -1,0 +1,3 @@
+scoreboard objectives remove heartrobber_molasses_count
+scoreboard objectives remove heartrobber_molasses_deposited
+scoreboard objectives remove heartrobber_yaw_1000

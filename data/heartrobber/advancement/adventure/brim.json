@@ -1,5 +1,5 @@
 {
-  "parent": "heartrobber:adventure/experience_bottle",
+  "parent": "heartrobber:adventure/xp_crystal",
   "criteria": {
     "has": {
       "conditions": {

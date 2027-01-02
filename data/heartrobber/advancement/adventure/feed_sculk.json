@@ -1,0 +1,19 @@
+{
+  "parent": "heartrobber:adventure/xp_crystal",
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancements.heartrobber.adventure.feed_sculk.description"
+    },
+    "icon": {
+      "id": "minecraft:sculk_catalyst"
+    },
+    "title": {
+      "translate": "advancements.heartrobber.adventure.feed_sculk.title"
+    }
+  }
+}

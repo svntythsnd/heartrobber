@@ -13,7 +13,19 @@
   },
   "criteria": {
     "crafted_molasses_sugar": {
-      "trigger": "minecraft:impossible"
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "minecraft:sugar_from_honey_bottle",
+        "ingredients": [
+          {
+            "predicates": {
+              "minecraft:custom_data": {
+                "heartrobber:type": 22
+              }
+            }
+          }
+        ]
+      }
     }
   }
 }

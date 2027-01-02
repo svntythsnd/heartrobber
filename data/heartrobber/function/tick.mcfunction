@@ -17,7 +17,6 @@ function heartrobber:tick/armor_stand_break_small
 function heartrobber:tick/armor_stand_break
 function heartrobber:tick/glass_frames
 function heartrobber:tick/mail_check
-execute as @a unless score @s heartrobber_molasses_count matches ..-1 run function heartrobber:tick/molasses_delta
 function heartrobber:tick/set_stand_components
 execute as @a run function heartrobber:tick/reconcile_advancements
 execute as @e[type=experience_orb] run function heartrobber:tick/clumps

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:brewing",
+  "input": {
+    "item": "minecraft:glass_bottle"
+  },
+  "output": {
+    "id": "minecraft:experience_bottle"
+  },
+  "reagent": {
+    "item": "minecraft:sculk"
+  }
+}
